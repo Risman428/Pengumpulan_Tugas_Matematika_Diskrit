@@ -4,10 +4,12 @@ body {
     color: #333;
     display: flex;
     justify-content: center;
-    align-items: center;
-    height: 100vh;
+    align-items: flex-start;   /* penting: konten mulai dari atas */
+    min-height: 100vh;         /* background tidak patah */
     margin: 0;
+    padding-top: 40px;         /* jarak dari atas */
 }
+
 .container {
     background: white;
     padding: 30px;
@@ -59,4 +61,27 @@ th {
     margin-top: 10px;
     font-weight: bold;
     color: #ff5500;
+}
+
+.card-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;     /* padding top lebih */
+}
+
+.card {
+    background: #3498db;
+    padding: 0px 25px 20px 25px;
+    border-radius: 12px;
+    color: #fff;
+    width: max-content;
+}
+
+.card table {
+    border-collapse: collapse;
+}
+
+.card td {
+    border: none;
+    padding: 6px 12px;
 }

@@ -35,6 +35,27 @@
         
     }
     ?>
+    <div class="card-wrapper">
+        <div class="card">
+            <table>
+                <tr>
+                    <td>Wendi Ilyasa</td>
+                    <td> - </td>
+                    <td>24110036</td>
+                </tr>
+                <tr>
+                    <td>Najuan Fikri Muzaki</td>
+                    <td> - </td>
+                    <td>24110008</td>
+                </tr>
+                <tr>
+                    <td>Risman Nurrizki</td>
+                    <td> - </td>
+                    <td>24110034</td>
+                </tr>
+            </table>
+        </div>
+    </div>
 </div>
 </body>
 </html>
