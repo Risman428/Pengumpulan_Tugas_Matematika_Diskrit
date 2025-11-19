@@ -4,10 +4,10 @@ body {
     color: #333;
     display: flex;
     justify-content: center;
-    align-items: flex-start;   /* penting: konten mulai dari atas */
-    min-height: 100vh;         /* background tidak patah */
+    align-items: flex-start;
+    min-height: 100vh;
     margin: 0;
-    padding-top: 40px;         /* jarak dari atas */
+    padding-top: 40px;
 }
 
 .container {
@@ -18,10 +18,12 @@ body {
     width: 360px;
     text-align: center;
 }
+
 h2 {
     color: #0078ff;
     margin-bottom: 20px;
 }
+
 input[type="number"] {
     width: 80%;
     padding: 10px;
@@ -30,6 +32,7 @@ input[type="number"] {
     text-align: center;
     font-size: 16px;
 }
+
 button {
     margin-top: 15px;
     padding: 10px 20px;
@@ -41,22 +44,27 @@ button {
     transition: 0.3s;
     font-size: 16px;
 }
+
 button:hover {
     background-color: #005fcc;
 }
+
 table {
     margin-top: 20px;
     width: 100%;
     border-collapse: collapse;
 }
+
 th, td {
     padding: 10px;
     border-bottom: 1px solid #ddd;
 }
+
 th {
     background-color: #0078ff;
     color: white;
 }
+
 .sisa {
     margin-top: 10px;
     font-weight: bold;
@@ -66,7 +74,7 @@ th {
 .card-wrapper {
     display: flex;
     justify-content: center;
-    margin-top: 20px;     /* padding top lebih */
+    margin-top: 20px;
 }
 
 .card {
